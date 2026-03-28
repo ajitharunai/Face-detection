@@ -1,0 +1,2 @@
+# Place custom Keras .hdf5 emotion models here.
+# The predictor will check this directory before falling back to the fer package model.
